@@ -42,7 +42,7 @@ function isCollide(snake){
 function gameEngine(){
     showScore.innerText = score;
 
-    // Part 1:Updating snake array and food:
+    // Part 1:Updating snake array and food:     
     if(isCollide(snakeArr)){
         backgroundMusic.pause();
         gameOverMusic.play();
@@ -104,7 +104,7 @@ function gameEngine(){
 
 
 
-//Main Logic:
+//Main Logic:(main logic of game)
 let highScore = localStorage.getItem("highScore");
 if(highScore === null){
     highScoreValue = 0;
